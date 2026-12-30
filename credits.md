@@ -62,3 +62,5 @@ Esse arquivo tem como objetivo creditar artistas/empresas responsáveis pelos ma
 - Mapas: Jambô Editora
 - Tokens: Jambô Editora
 - Handouts: Jambô Editora
+
+### As revistas #10 em diante foram feitas exclusivamente com o material da Jambô Editora.
